@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bookmarker</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+  </head>
+
+  <body>
+    <section id="page">
+      <div class="container">
+        <div class="text-center">
+          <div class="head border-style">
+            <h1 class="p-5">Bookmarker</h1>
+          </div>
+
+          <div class="border-style">
+            <h2 class="p-5">
+              <i class="fa-solid fa-bookmark"></i>
+              Bookmark your favorite sites
+              <i class="fa-solid fa-bookmark"></i>
+            </h2>
+
+            <div class="text-start">
+              <div class="mb-3">
+                <label
+                  oninput="validateName()"
+                  for="bookmarkName"
+                  class="form-label"
+                  ><i class="fa-solid fa-book-bookmark px-2 py-2"></i>Site
+                  Name</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="bookmarkName"
+                  placeholder="Bookmark Name"
+                />
+              </div>
+            </div>
+            <div class="text-start">
+              <div class="mb-3">
+                <label
+                  oninput="validateUrl()"
+                  for="websiteUrl"
+                  class="form-label"
+                  ><i class="fa-solid fa-link px-2 py-2"></i>Site URL</label
+                >
+                <input
+                  type="url"
+                  class="form-control"
+                  id="websiteUrl"
+                  placeholder="Website URL"
+                />
+              </div>
+            </div>
+            <div class="py-3">
+              <button
+                onclick="addWebsite()"
+                type="button"
+                class="btn px-5 py-2 btn-submit"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+
+          <table class="table mt-4 text-center bg-light">
+            <thead>
+              <tr>
+                <th class="text-capitalize">index</th>
+                <th class="text-capitalize">Website Name</th>
+                <th class="text-capitalize">Visit</th>
+                <th class="text-capitalize">Delete</th>
+              </tr>
+            </thead>
+            <tbody id="table-data"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="error-template" class="error-template p-5" style="display: none">
+        <div class="error-template-header py-4">
+          <span class="error-dot error-dot-red"></span>
+          <span class="error-dot error-dot-yellow"></span>
+          <span class="error-dot error-dot-green"></span>
+        </div>
+        <strong>
+          Site Name or URL is not valid, Please follow the rules below:
+        </strong>
+        <ul class="error-template-list">
+          <li>
+            <i class="fa-regular fa-circle-xmark error-icon"></i>
+            Site name must contain at least 3 characters
+          </li>
+          <li>
+            <i class="fa-regular fa-circle-xmark error-icon"></i>
+            Site URL must be a valid one
+          </li>
+        </ul>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

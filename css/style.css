@@ -1,0 +1,94 @@
+.error-template-header {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.error-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.error-dot-red {
+  background-color: #ff5f56;
+}
+.error-dot-yellow {
+  background-color: #ffbd2e;
+}
+.error-dot-green {
+  background-color: #27c93f;
+}
+.error-template-list {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.error-template-list li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+.error-icon {
+  color: #d30820;
+  margin-right: 10px;
+  font-size: 1.1em;
+}
+#page {
+  background-color: #f7ecde;
+  min-height: 100vh;
+}
+
+#page .head h1 {
+  font-size: 3.125rem;
+  color: #352e28;
+  font-weight: 500;
+  font-family: "Pacifico", cursive;
+  position: relative;
+  z-index: 1;
+}
+
+#page .head h1::after {
+  content: "";
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20%;
+  height: 10%;
+  background-color: #fec260;
+  z-index: -1;
+  transition: all 1s;
+}
+#page .head h1:hover::after {
+  height: 20%;
+  top: 45%;
+}
+
+#page .border-style {
+  border-bottom: dashed 1.1px;
+}
+#page h2 {
+  font-family: "Righteous", sans-serif;
+  font-size: 1.5625rem;
+  background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+
+#page .btn-submit {
+  background-color: #d1512d;
+  color: #ffff;
+}
+#page .btn-visit {
+  background-color: #8a9e23;
+  color: #ffff;
+}
+
+#page .btn-delete {
+  background-color: #d30820;
+  color: #ffff;
+}
